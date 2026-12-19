@@ -611,6 +611,85 @@ a {
     transform: scale(1.15);
 }
 
+
+/* --------------------------------
+   Contact
+-------------------------------- */
+
+.text-box {
+    background-color: #DCEEFF;
+    border: 1px solid #B8D9F5;
+    padding: 18px 15px;
+    text-align: center;
+    border-radius: 12px;
+    color: #123B63;
+    height: auto !important;
+    min-height: 0 !important;
+    box-shadow: 0 4px 15px rgba(18, 59, 99, 0.12);
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.text-box h5 {
+    color: #123B63;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.text-box p {
+    color: #345B7D;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.text-box:hover {
+    background-color: #CBE4FA;
+    box-shadow: 0 6px 20px rgba(18, 59, 99, 0.2);
+}
+
+.my-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.my-image img {
+    display: block;
+    width: 60%;
+    max-width: 700px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.contact-title {
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
+
+.contact-title h2 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #082f5b;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 12px;
+}
+
+.contact-title h2::after {
+    content: "";
+    position: absolute;
+    width: 65%;
+    height: 3px;
+    background-color: rgb(44, 13, 85);
+    bottom: 0;
+    right: 17.5%;
+    border-radius: 5px;
+}
+
+
 /* --------------------------------
    Responsive
 -------------------------------- */
