@@ -10,19 +10,94 @@
 
 <div class="container py-5">
 
-    <div class="honor-btn">رتبه‌های برتر کنکور سراسری ۱۴۰۵</div>
+    <div class="gallery-title">
+        <h1>تالار افتخارات</h1>
+        <div class="title-line"></div>
+        <p>نگاهی به افتخارات مدرسه</p>
+    </div>
 
-    <img src="{% static 'images/honors.jpg' %}" alt="رتبه‌های برتر دبیرستان انرژی مثبت در کنکور" class="honor-img">
+    <div class="honor-title-bar">رتبه‌های برتر کنکور در یک نگاه</div>
 
-    <div class="honor-btn">مدال‌های المپیادهای علمی کشوری</div>
+    <img src="{% static 'images/honor-1405.jpg' %}"
+        class="honor-img m-4"
+        alt="رتبه‌های برتر دبیرستان انرژی مثبت در کنکور ">
+
+    <div class="honor-title-bar">رتبه‌های برتر کنکور طی سالها</div>
+
+    <div class="m-4" id="school-gallery">
+
+        <div class="gallery-slider">
+
+            <img id="AkharinAks"
+                src="{% static 'images/honor-1404-2.png' %}"
+                class="w-100 rounded-3"
+                style="max-height: 700px;"
+                alt="تصویر دبیرستان انرژی مثبت">
+
+            <button type="button"
+                class="gallery-arrow gallery-left"
+                onclick="changeGalleryImage('AkharinAks', 1)">
+                ❯
+            </button>
+
+            <button type="button"
+                class="gallery-arrow gallery-right"
+                onclick="changeGalleryImage('AkharinAks', -1)">
+                ❮
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="honor-title-bar">مدال‌های المپیادهای علمی کشوری</div>
 
     <div class="medal-row">
         <img src="{% static 'images/bronze.jpg' %}" alt="برنز: ۴">
         <img src="{% static 'images/silver.jpg' %}" alt="نقره: ۲">
     </div>
 
-    <img src="{% static 'images/olympiad.jpg' %}" alt="مدال آوران المپیادهای" class="olympiad-img">
+    <img src="{% static 'images/olympiad.jpg' %}" class="olympiad-img" alt="مدال آوران المپیادهای">
 
 </div>
+
+<script>
+
+const galleries = {
+
+    "AkharinAks": [
+        "{% static 'images/honor-1404-2.png' %}",
+        "{% static 'images/honor-1403.jpg' %}",
+        "{% static 'images/honor-1402.jpg' %}",
+        "{% static 'images/honor-1401.jpg' %}",
+    ],
+};
+
+const galleryIndexes = {
+    "AkharinAks": 0,
+};
+
+function changeGalleryImage(galleryId, direction) {
+
+    const image = document.getElementById(galleryId);
+
+    image.classList.add("fade-out");
+
+    setTimeout(function () {
+
+        galleryIndexes[galleryId] =
+            (galleryIndexes[galleryId] + direction + galleries[galleryId].length)
+            % galleries[galleryId].length;
+
+        image.src = galleries[galleryId][galleryIndexes[galleryId]];
+
+        image.onload = function () {
+            image.classList.remove("fade-out");
+        };
+
+    }, 300);
+}
+
+</script>
 
 {% endblock %}

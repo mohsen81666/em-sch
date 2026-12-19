@@ -462,7 +462,7 @@ a {
    Honors page
 -------------------------------- */
 
-.honor-btn {
+.honor-title-bar {
     display: block;
     background-color: #5b9bd5;
     color: #fff;
@@ -479,7 +479,6 @@ a {
     display: block;
     max-width: 100%;
     height: auto;
-    margin: 30px auto;
 }
 
 .medal-row {
@@ -487,7 +486,7 @@ a {
     justify-content: center;
     gap: 30px;
     flex-wrap: wrap;
-    margin: 30px auto;
+    margin-top: -12px;
 }
 
 .medal-row img {
@@ -496,7 +495,7 @@ a {
     height: auto;
 }
 
-.olympiad.jpg {
+.olympiad-img {
     display: block;
     max-width: 100%;
     height: auto;
