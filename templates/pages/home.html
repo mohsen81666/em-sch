@@ -1,5 +1,4 @@
 {% extends "base.html" %}
-
 {% load static %}
 
 {% block title %}
@@ -10,13 +9,12 @@
 
 <section class="container py-5">
 
-    <div class="GuzCharb1">
-
-        <div class="GuzCharb2">
+    <div class="school-frame-outer">
+        <div class="school-frame-inner">
 
             <img src="{% static 'images/MadresePhoto.png' %}"
-                    class="SchoolMainImage"
-                    alt="دبیرستان انرژی مثبت">
+                class="SchoolMainImage"
+                alt="دبیرستان انرژی مثبت">
 
             <div class="SchoolMainText">
 
@@ -24,20 +22,23 @@
 
                 <p>
                     دبیرستان پسرانه دوره دوم «انرژی مثبت» در سال ۱۳۹۷ با همکاری جمعی از معاونان و دبیران باتجربه دبیرستان انرژی اتمی تأسیس شد؛
-                        مجموعه‌ای که از همان آغاز، تجربه ارزشمند آموزشی آن مجموعه را با نگاهی تازه و رویکردی دانش‌آموزمحور پیوند زد.
-                        انرژی مثبت با تمرکز بر تقویت بنیه علمی و رشد فرهنگی دانش‌آموزان، بستری فراهم کرده است که در آن، موفقیت تحصیلی در کنار پرورش شخصیت، مسئولیت‌پذیری و مهارت‌های زندگی معنا پیدا می‌کند.
-                        آنچه در ادامه می‌خوانید، مروری است بر ارکان این مجموعه: از کادر آموزشی و برنامه‌های درسی تا فعالیت‌های فرهنگی، امکانات آموزشی و دستاوردهای دانش‌آموزان.
+                    مجموعه‌ای که از همان آغاز، تجربه ارزشمند آموزشی آن مجموعه را با نگاهی تازه و رویکردی دانش‌آموزمحور پیوند زد.
+                    انرژی مثبت با تمرکز بر تقویت بنیه علمی و رشد فرهنگی دانش‌آموزان، بستری فراهم کرده است که در آن، موفقیت تحصیلی در کنار پرورش شخصیت، مسئولیت‌پذیری و مهارت‌های زندگی معنا پیدا می‌کند.
+                    آنچه در ادامه می‌خوانید، مروری است بر ارکان این مجموعه: از کادر آموزشی و برنامه‌های درسی تا فعالیت‌های فرهنگی، امکانات آموزشی و دستاوردهای دانش‌آموزان.
                 </p>
 
                 <div class="d-flex flex-nowrap justify-content-center gap-3 mt-4">
 
                     <a href="{% static 'files/Moarefi.pdf' %}"
-                        download class="btn buttons">
+                        download
+                        class="btn buttons">
                         فایل معرفی مدرسه
                     </a>
 
                     <a href="https://em-sch.ir/register"
-                        target="_blank" rel="noopener noreferrer" class="btn buttons">
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn buttons">
                         ثبت نام آزمون ورودی
                     </a>
 
@@ -50,14 +51,14 @@
             </div>
 
         </div>
-
     </div>
+
+</section>
 
 <section class="container py-5">
 
-    <div class="GuzCharb1">
-
-        <div class="GuzCharb2">
+    <div class="school-frame-outer">
+        <div class="school-frame-inner">
 
             <h2 class="mb-4">توجه داشته باشید:</h2>
 
@@ -102,10 +103,6 @@
             <p>
                 جدای از یادگیری و درس خواندن، در انرژی مثبت همیشه زمانی برای اردوهای تفریحی و مراسم‌های مذهبی در نظر گرفته می‌شود.
                 ما بر این باوریم که در کنار تمام فشارهای درسی، باید فضایی برای تفریح و نشاط نیز باز بماند.
-            </p>
-
-            <p class="mt-3 text-muted text-center">
-                برای مشاهده تصاویر قبلی و بعدی از فلش‌ها استفاده کنید.
             </p>
 
             <div class="mt-5" id="activities-gallery">
@@ -158,32 +155,24 @@
             </p>
 
         </div>
-
     </div>
 
 </section>
 
-<section class="container-fluid Py-5 px-0">
+<section class="container-fluid py-5 px-0">
 
-    <div style="
-        background-color: rgb(68, 68, 156);
-        padding: 10px;
-        border: 5px solid #32338d;
-        border-radius: 10px;
-    ">
-
-        <div style="
-            background-color: #dfdfe2;
-            border: 5px solid #32338d;
-            padding: 30px;
-            text-align: center;
-            border-radius: 15px;
-        ">
+    <div class="school-frame-outer">
+        <div class="school-frame-inner honors-content">
 
             <h2 class="mb-4">شکوفایی دانش‌آموزان</h2>
+
             <p>
                 نتیجه تمام این زحمات را دانش‌آموزانی می‌بینند که با ما همراه بوده‌اند و با تلاش و پشتکار خودشان،
                 به آنچه شایسته‌اش بودند رسیده‌اند.
+            </p>
+
+            <p class="mt-3 text-muted text-center">
+                برای مشاهده تصاویر قبلی و بعدی از فلش‌ها استفاده کنید.
             </p>
 
             <div class="mt-5" id="school-gallery">
@@ -191,20 +180,20 @@
                 <div class="gallery-slider">
 
                     <img id="AkharinAks"
-                            src="{% static 'images/Honor1.jpg' %}"
-                            class="w-100 rounded-3"
-                            style="max-height: 700px;"
-                            alt="تصویر دبیرستان انرژی مثبت">
+                        src="{% static 'images/Honor1.jpg' %}"
+                        class="w-100 rounded-3"
+                        style="max-height: 700px;"
+                        alt="تصویر دبیرستان انرژی مثبت">
 
                     <button type="button"
-                            class="gallery-arrow gallery-left"
-                            onclick="changeGalleryImage('AkharinAks', 1)">
+                        class="gallery-arrow gallery-left"
+                        onclick="changeGalleryImage('AkharinAks', 1)">
                         ❯
                     </button>
 
                     <button type="button"
-                            class="gallery-arrow gallery-right"
-                            onclick="changeGalleryImage('AkharinAks', -1)">
+                        class="gallery-arrow gallery-right"
+                        onclick="changeGalleryImage('AkharinAks', -1)">
                         ❮
                     </button>
 
@@ -213,38 +202,35 @@
             </div>
 
             <p class="mt-3 text-muted">
-                برای مشاهده تصاویر بعدی و قبلی از فلش‌ها استفاده کنید.
-            </p>
-
-            <p class="mt-3 text-muted">
                 <a href="http://127.0.0.1:8000/gallery/">
                     برای اطلاعات بیشتر از افتخارات مدرسه روی متن کلیک کنید.
                 </a>
             </p>
 
         </div>
-
     </div>
 
 </section>
 
 
 <script>
+
 const galleries = {
+
     "AkharinAks": [
         "{% static 'images/Honor1.jpg' %}",
         "{% static 'images/Honor2.png' %}",
         "{% static 'images/Honor3.jpg' %}"
     ],
 
- "AksTafrihat": [
-    "{% static 'images/Aks3.jpg' %}",
-    "{% static 'images/Aks4.jpg' %}",
-    "{% static 'images/Aks5.jpg' %}",
-    "{% static 'images/Aks6.jpg' %}",
-    "{% static 'images/Aks7.jpg' %}",
-    "{% static 'images/Aks8.jpg' %}"
-]
+    "AksTafrihat": [
+        "{% static 'images/Aks3.jpg' %}",
+        "{% static 'images/Aks4.jpg' %}",
+        "{% static 'images/Aks5.jpg' %}",
+        "{% static 'images/Aks6.jpg' %}",
+        "{% static 'images/Aks7.jpg' %}",
+        "{% static 'images/Aks8.jpg' %}"
+    ]
 };
 
 const galleryIndexes = {
@@ -272,6 +258,7 @@ function changeGalleryImage(galleryId, direction) {
 
     }, 300);
 }
+
 </script>
 
 {% endblock %}

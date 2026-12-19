@@ -260,18 +260,39 @@ a {
     transform: scale(1.1);
 }
 
-.GuzCharb1 {
+/* قاب بیرونی بخش‌های سایت */
+.school-frame-outer {
     background-color: rgb(68, 68, 156);
     padding: 10px;
     border: 5px solid #32338d;
     border-radius: 20px;
 }
 
-.GuzCharb2 {
+/* قاب داخلی بخش‌های سایت */
+.school-frame-inner {
     background-color: #dfdfe2;
     border: 5px solid #32338d;
     padding: 30px;
     border-radius: 15px;
+}
+
+/* تصویر بخش معرفی مدرسه */
+.SchoolMainImage {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* متن بخش معرفی مدرسه */
+.SchoolMainText {
+    padding: 35px;
+    text-align: right;
+}
+
+/* بخش افتخارات */
+.honors-content {
+    text-align: center;
 }
 
 .SchoolMainImage {
