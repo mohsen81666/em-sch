@@ -434,6 +434,30 @@ a {
     font-size: 15px;
 }
 
+.educator-description {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.8;
+    text-align: center;
+    margin-top: 8px;
+}
+
+/* کارت مدیر مجموعه در بالای صفحه */
+.featured-educator {
+    max-width: 350px;
+    margin: 0 auto 45px;
+}
+
+.featured-educator .educator-card {
+    width: 100%;
+}
+
+.featured-educator .educator-card img {
+    height: 280px;
+    object-fit: contain;
+}
+
+
 /* --------------------------------
    Honors page
 -------------------------------- */
