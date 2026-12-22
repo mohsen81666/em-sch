@@ -11,10 +11,9 @@
 
 <section class="container py-5">
 
-    <!-- Playlist heading -->
-    <div class="mb-4">
-        <h1 class="h3 mb-3">{{ playlist.title }}</h1>
-
+    <div class="page-title">
+        <h1>{{ playlist.title }}</h1>
+        <div class="title-line"></div>
         {% if playlist.description %}
             <p class="text-muted">
                 {{ playlist.description }}
