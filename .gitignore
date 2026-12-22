@@ -3,5 +3,7 @@ __pycache__
 /configs/__pycache__
 /website/__pycache__
 
+db.sqlite3
+
 # Applications
 .vscode

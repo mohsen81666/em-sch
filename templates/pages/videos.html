@@ -13,34 +13,81 @@
     <div class="row align-items-center g-4">
 
         <div class="col-12 text-center">
-            <h2 class="video-title">ویدیو های آموزشی</h2>
+            <h2 class="videos-title">ویدیوهای آموزشی</h2>
             <span class="title-line"></span>
+            <p>
+                  مجموعه آموزشی انرژی مثبت با همکاری دبیرستان انرژی اتمی
+                  و با بهره‌مندی از اساتید برجسته،
+                  اقدام به ضبط کلاس‌های تدریس دروس
+                  <b>آزمون ورودی دبیرستان‌های برتر</b>
+                  نموده است.
+            </p>
         </div>
 
         <div class="gallery">
-            <img src="{% static 'images/zehtab.jpg' %}"
-                alt="دبیرستان انرژی مثبت">
 
-            <img src="{% static 'images/kiumarci.jpg' %}"
-                alt="دبیرستان انرژی مثبت">
+            {% for playlist in playlists %}
 
-            <img src="{% static 'images/sadafi-tehran.jpg' %}"
-                alt="دبیرستان انرژی مثبت">
+                <div class="">
 
-            <img src="{% static 'images/aezi.jpg' %}"
-                alt="دبیرستان انرژی مثبت">
+                    <div class="playlist-card h-100">
 
-            <img src="{% static 'images/hosseini.jpg' %}"
-                alt="دبیرستان انرژی مثبت">
+                        <!-- Thumbnail -->
+                        <a href="{% url 'video_playlist' slug=playlist.slug %}"
+                           class="playlist-thumbnail">
 
-            <img src="{% static 'images/mahmud-amiri.jpg' %}"
-                alt="دبیرستان انرژی مثبت">
+                            {% if playlist.thumbnail %}
 
-            <img src="{% static 'images/servati1.jpg' %}"
-                alt="دبیرستان انرژی مثبت">
+                                <img
+                                    src="{{ playlist.thumbnail.url }}"
+                                    alt="{{ playlist.title }}"
+                                    loading="lazy">
 
-            <img src="{% static 'images/servati2.jpg' %}"
-                alt="دبیرستان انرژی مثبت">
+                            {% else %}
+
+                                <div class="playlist-placeholder">
+                                    <span>▶</span>
+                                </div>
+
+                            {% endif %}
+
+                            <span class="playlist-video-count">
+                                {{ playlist.videos.count }} ویدیو
+                            </span>
+
+                        </a>
+
+                        <!-- Content -->
+                        <div class="playlist-card-body">
+
+                            <h2>
+                                <a href="{% url 'video_playlist' slug=playlist.slug %}">
+                                    {{ playlist.title }}
+                                </a>
+                            </h2>
+
+                            {% if playlist.description %}
+                                <p>
+                                    {{ playlist.description|truncatewords:20 }}
+                                </p>
+                            {% endif %}
+
+                            <a href="{% url 'video_playlist' slug=playlist.slug %}"
+                               class="btn btn-register mt-3">
+
+                                مشاهده مجموعه
+                                <span class="me-2">←</span>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            {% endfor %}
+
         </div>
 
     </div>

@@ -1,0 +1,108 @@
+
+{% extends "base.html" %}
+
+{% load static %}
+
+{% block title %}
+    {{ playlist.title }} | دبیرستان انرژی مثبت
+{% endblock %}
+
+{% block content %}
+
+<section class="container py-5">
+
+    <!-- Playlist heading -->
+    <div class="mb-4">
+        <h1 class="h3 mb-3">{{ playlist.title }}</h1>
+
+        {% if playlist.description %}
+            <p class="text-muted">
+                {{ playlist.description }}
+            </p>
+        {% endif %}
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Video player -->
+        <div class="col-lg-8">
+
+            {% if selected_video %}
+
+                <div class="playlist-player">
+
+                    <div class="aparat-player">
+                        <iframe
+                            src="{{ selected_video.embed_url }}"
+                            allowfullscreen
+                            webkitallowfullscreen
+                            mozallowfullscreen
+                            title="{{ selected_video.title }}">
+                        </iframe>
+                    </div>
+
+                </div>
+
+                <h2 class="h5 mt-3">
+                    {{ selected_video.title }}
+                </h2>
+
+            {% else %}
+
+                <div class="alert alert-info">
+                    هنوز ویدیویی به این مجموعه اضافه نشده است.
+                </div>
+
+            {% endif %}
+
+        </div>
+
+        <!-- Video list -->
+        <div class="col-lg-4">
+
+            <div class="playlist-list">
+
+                <h2 class="h5 mb-3">
+                    ویدیوهای این مجموعه
+                    <span class="badge bg-secondary">
+                        {{ videos|length }}
+                    </span>
+                </h2>
+
+                {% for video in videos %}
+
+                    <a href="?video={{ video.id }}"
+                       class="playlist-video-item
+                       {% if selected_video.id == video.id %}active{% endif %}">
+
+                        <div class="video-number">
+                            {{ forloop.counter }}
+                        </div>
+
+                        <div class="video-info">
+                            <div class="video-title">
+                                {{ video.title }}
+                            </div>
+
+                            {% if selected_video.id == video.id %}
+                                <small>در حال پخش</small>
+                            {% endif %}
+                        </div>
+
+                        <div class="video-play-icon">
+                            <i class="bi bi-play-circle"></i>
+                        </div>
+
+                    </a>
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
