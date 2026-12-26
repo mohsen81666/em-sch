@@ -769,6 +769,14 @@ a {
         padding: 20px;
     }
 
+    .honor-title-bar {
+        font-size: 1.2rem;
+    }
+
+    .medal-row img {
+        max-width: 140px;
+    }
+
     .educators-grid {
         grid-template-columns: repeat(2, 1fr);
     }
